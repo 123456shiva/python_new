@@ -10,4 +10,4 @@ for word in words:
     else:
         frequency[word] = 1
 
-print(frequency)
+print(frequency) 
